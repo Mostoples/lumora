@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Masuk ke dalam materi | Game LUMORA</title>
+<meta name="description" content="Jelajahi satu sekolah interaktif bersama LUMORA. Bicara, sentuh, dan kumpulkan tiga belas temuan.">
+<meta name="theme-color" content="#1d2b38">
+<link rel="icon" href="../brand/logo-a-pantul.svg" type="image/svg+xml">
+<link rel="stylesheet" href="game.css">
+</head>
+<body class="judul">
+<canvas id="layar" tabindex="0" aria-label="Sekolah tiga dimensi. Pakai tombol panah untuk berjalan, Shift untuk berlari, E untuk berinteraksi, dan M untuk membuka peta."></canvas>
+<div id="tirai-muat"></div>
+<header>
+  <a href="../index.html" class="logo" aria-label="Ke situs LUMORA"><img src="../brand/logo-a-pantul-teks-putih.svg" alt="LUMORA" width="118" height="23"></a>
+  <div class="alat">
+    <button id="suara" class="bulat" aria-pressed="false" aria-label="Suara mati"><svg viewBox="0 0 24 24"><path d="M4 10v4h3.5L12 18V6L7.500 10z"/><path class="on" d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="off" d="M16 10l4.500 4.500M20.500 10L16 14.500"/></svg></button>
+    <button id="menu" class="bulat" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M5 9h14M5 15h14"/></svg></button>
+  </div>
+</header>
+<main id="depan">
+  <h1>Masuk ke dalam materi.</h1>
+  <p>Jelajahi seluruh sekolah bersama LUMORA. Bicara, sentuh, dan kumpulkan tiga belas temuan.</p>
+  <div class="baris"><button id="mulai" class="pil">Mulai</button><button id="ulang" class="polos" hidden>Main dari awal</button></div>
+  <small>Tampilan hologram adalah ilustrasi.</small>
+</main>
+<section id="hud" aria-live="polite">
+  <div id="misi"><div id="maju"><span id="titik" aria-hidden="true"></span><b id="hitung"></b></div><p id="tugas"></p><p id="arah" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 17-7-4-7 4z"/></svg><span></span></p></div>
+  <div id="lokasi"><canvas id="mini" width="300" height="300" role="button" aria-label="Buka peta sekolah"></canvas><p id="daerah"></p></div>
+  <p id="petunjuk"></p>
+  <div id="kanan"><button id="pakai" hidden><kbd>E</kbd><span></span></button><button id="lumora" class="pil"><kbd>L</kbd><span>Pakai LUMORA</span></button></div>
+</section>
+<div id="tuas" aria-hidden="true"><i></i></div>
+<section id="kartu" class="kaca" role="status"></section>
+<section id="panel" class="kaca" role="dialog" aria-modal="true" aria-labelledby="p-nama"><h2 id="p-nama"></h2><p id="p-teks" aria-live="polite"></p><div id="p-geser" hidden><input id="geser" type="range" aria-label="Atur percobaan"><output id="baca"></output></div><output id="baca2" hidden></output><div id="p-opsi"></div></section>
+<section id="peta" class="kaca" role="dialog" aria-modal="true" aria-labelledby="d-judul"><header><h2 id="d-judul">Peta sekolah</h2><button id="d-tutup" class="bulat" aria-label="Tutup peta"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><p id="d-info"></p><div id="d-isi"><canvas id="denah" width="994"></canvas><div id="d-daftar"></div></div></section>
+<noscript><p class="gagal kaca">Game ini memerlukan JavaScript.</p></noscript>
+<script src="mesin.js"></script><script src="dunia.js"></script><script src="sekolah.js"></script><script src="orang.js"></script><script src="efek.js"></script><script src="pelajaran.js"></script><script src="cerita.js"></script><script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "hosting": {
+    "public": "publik",
+    "predeploy": "python siapkan.py",
+    "headers": [
+      { "source": "**", "headers": [{ "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }, { "key": "Cache-Control", "value": "no-cache" }] },
+      { "source": "**/*.@(webp|woff2)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] }
+    ]
+  }
+}

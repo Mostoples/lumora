@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#14202a"><title>LUMORA</title><meta name="description" content="Belajar, masuk kelas, dan membuat hologram sendiri bersama LUMORA.">
+<link rel="icon" href="../brand/logo-a-pantul.svg"><link rel="stylesheet" href="app.css"></head><body>
+<a class="lompat" href="#layar">Langsung ke isi</a>
+<nav id="nav" aria-label="Utama"><a class="logo" href="#/" aria-label="LUMORA, beranda"><img src="../brand/logo-a-pantul-teks-putih.svg" alt="" height="28"></a>
+<a href="#/" data-n="beranda"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Beranda</a>
+<a href="#/kursus" data-n="kursus"><svg viewBox="0 0 24 24"><path d="M12 6c-2-1.500-5-2-8-2v14c3 0 6 .5 8 2 2-1.500 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"/></svg>Kursus</a>
+<a href="#/kelas" data-n="kelas"><svg viewBox="0 0 24 24"><path d="M3 5h18v11H3zM8 20l4-4 4 4"/></svg>Kelas</a>
+<a href="#/kreasi" data-n="kreasi"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></svg>Kreasi</a>
+<a href="#/profil" data-n="profil"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7"/></svg>Profil</a></nav>
+<main id="layar" tabindex="-1"></main>
+<div class="penuh" id="sesi" role="dialog" aria-modal="true" aria-labelledby="s-judul" hidden>
+  <div class="panggung"><video id="peraga" muted loop playsinline preload="auto"></video><canvas id="simulasi" hidden></canvas></div>
+  <header class="atas"><button class="tutup" data-aksi="tutup">Tutup</button><b id="s-judul"></b><span id="s-langkah"></span></header>
+  <div class="jalur"><i id="jalur"></i></div>
+  <div class="sisi"><article class="kaca" id="kartu" aria-live="polite"></article><p class="adaptif" id="adaptif"></p>
+  <footer><button class="kedua" data-aksi="mundur" id="mundur">Kembali</button><button class="kedua" data-aksi="jeda">Istirahat</button><button class="utama" data-aksi="lanjut" id="lanjut">Lanjut</button></footer></div>
+</div>
+<div class="penuh jeda" id="jeda" role="dialog" aria-modal="true" aria-labelledby="j-judul" hidden><h1 id="j-judul">Lihat benda yang jauh</h1><p>Pilih sesuatu sekitar 6 meter dari Anda dan kedipkan mata perlahan.</p><strong id="hitung" role="timer">20</strong><button class="kedua" data-aksi="selesai-jeda">Lewati</button></div>
+<div id="pesan" role="status" hidden></div>
+<script src="data.js"></script><script src="ruang3d.js"></script><script src="sim.js"></script><script src="studio.js"></script><script src="app.js"></script></body></html>

@@ -1,0 +1,25 @@
+# hasil bangun dan sementara
+publik/
+.firebase/
+__pycache__/
+*.pyc
+*.log
+*.blend1
+film/frames/
+film/*.wav
+film/narasi/*.wav
+asisten/uji/keluaran.wav
+
+# rahasia
+.env*
+rahasia.h
+
+# suara HUD dari pihak lain, izinnya belum dipastikan, beserta film yang memuatnya
+Futuristic interface HUD sound effects.mp3
+assets/hud/
+assets/profil.mp4
+film/*.mp4
+
+# versi lama; hanya sumber game yang masih dipakai
+arsip/*
+!arsip/game-sumber/

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>LUMORA di ruangan Anda</title><meta name="description" content="Letakkan tata surya, cermin cekung, dan bak pembiasan di ruangan Anda lewat kamera HP."><meta name="theme-color" content="#0f1a23">
+<link rel="icon" href="../brand/logo-a-pantul.svg" type="image/svg+xml"><link rel="stylesheet" href="mr.css"></head><body>
+<video id="kamera" playsinline muted hidden></video><img id="ruang" src="../assets/kelas-tanpa.webp" alt="" hidden><canvas id="gl"></canvas>
+<div id="ui">
+<header><a href="../index.html" aria-label="Kembali ke situs LUMORA"><img src="../brand/logo-a-pantul-teks-putih.svg" alt="LUMORA"></a><span><button class="kecil" id="ulang" type="button" hidden>Pindahkan</button> <button id="keluar" type="button" hidden>Selesai</button></span></header>
+<p id="petunjuk" role="status" hidden></p><div id="nama" aria-hidden="true"></div>
+<div id="kartu" role="dialog" aria-labelledby="k-judul" hidden><button id="k-tutup" type="button" aria-label="Tutup">&times;</button><h2 id="k-judul"></h2><p id="k-isi"></p><button class="dengar" id="k-baca" type="button">Bacakan</button></div>
+<div id="kendali" hidden><label id="atur"><span id="atur-n"></span><input id="geser" type="range"></label><div id="tab" role="group" aria-label="Materi"><button type="button" data-m="0" aria-pressed="true">Tata surya</button><button type="button" data-m="1" aria-pressed="false">Cermin cekung</button><button type="button" data-m="2" aria-pressed="false">Pembiasan</button></div></div>
+<button class="pil" id="letak" type="button" hidden>Letakkan di sini</button></div>
+<main id="awal"><div><h1>Hadirkan di ruangan Anda.</h1><p>Arahkan HP ke lantai atau meja, lalu letakkan tata surya di sana. Berjalanlah di sekelilingnya dan sentuh planetnya.</p><button class="pil" id="mulai" type="button">Buka kamera</button><button class="teks" id="tanpa" type="button">Coba tanpa kamera</button><p class="cetak">Agar hologram menempel lebih tepat, <a href="../unduh/lumora-penanda.pdf">cetak penandanya</a> dan letakkan di meja.</p><small id="info">Gambar kamera hanya diolah di HP Anda dan tidak dikirim ke mana pun.</small></div></main>
+<script src="mr.js" defer></script></body></html>

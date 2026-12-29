@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LUMORA, pilihan logo</title>
+<style>
+@font-face{font-family:Familjen;src:url(../assets/familjen-grotesk.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--ink:#14222b;--mute:#4c626e;--fog:#eef2f4;--line:#cdd8dd}
+*{box-sizing:border-box;margin:0}body{font:400 18px/1.5 Familjen,system-ui,sans-serif;color:var(--ink);background:#fff}
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:radial-gradient(90% 80% at 68% 46%,#fff 0 30%,#f3f6f7 62%,#dfe7eb 100%)}
+#plexus{position:absolute;inset:0;width:100%;height:100%}
+.hero div{position:absolute;left:clamp(24px,6vw,96px);bottom:clamp(40px,11vh,120px)}
+h1{max-width:7ch;font-weight:500;font-size:clamp(44px,6vw,92px);line-height:.98;letter-spacing:-.03em;text-wrap:balance}
+.hero p{margin-top:20px;color:var(--mute);max-width:34ch}
+section{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border-top:1px solid var(--line)}
+.mark{display:grid;place-items:center;padding:clamp(40px,8vw,120px);background:linear-gradient(160deg,#fff,var(--fog))}.mark img{width:min(260px,60%)}
+.info{padding:clamp(32px,6vw,88px);display:flex;flex-direction:column;justify-content:center;gap:28px}
+.info>img{width:min(440px,100%)}h2{font-weight:500;font-size:32px;line-height:1.1;letter-spacing:-.015em}.info p{max-width:46ch;color:var(--mute)}
+.uji{display:flex;align-items:center;gap:24px;flex-wrap:wrap}.gelap{background:var(--ink);padding:20px 26px;border-radius:6px}.gelap img{display:block;height:34px}
+@media(max-width:760px){section{grid-template-columns:1fr}.hero div{bottom:40px}}
+</style></head><body>
+<header class="hero"><canvas id="plexus" aria-hidden="true"></canvas><div><h1>Pilih logo LUMORA</h1><p>Tiga arah di bawah ini. Latar ini contoh gaya untuk aplikasi, video, dan website.</p></div></header>
+<main>
+<section><div class="mark"><img src="logo-a-pantul.svg" alt="Logo A"></div><div class="info"><img src="logo-a-pantul-teks.svg" alt="LUMORA"><div><h2>A. Pantul</h2><p>Huruf L dari jalur cahaya di dalam kacamata: turun dari layar, mengenai kaca miring, lalu berbelok ke mata.</p></div><div class="uji"><span class="gelap"><img src="logo-a-pantul-teks-putih.svg" alt=""></span><img src="logo-a-pantul.svg" width="48" alt=""><img src="logo-a-pantul.svg" width="24" alt=""><img src="logo-a-pantul.svg" width="16" alt=""></div></div></section>
+<section><div class="mark"><img src="logo-b-tetes.svg" alt="Logo B"></div><div class="info"><img src="logo-b-tetes-teks.svg" alt="LUMORA"><div><h2>B. Tetes</h2><p>Mata di dalam setetes air, untuk kenyamanan mata dan suasana hujan.</p></div><div class="uji"><span class="gelap"><img src="logo-b-tetes-teks-putih.svg" alt=""></span><img src="logo-b-tetes.svg" width="48" alt=""><img src="logo-b-tetes.svg" width="24" alt=""><img src="logo-b-tetes.svg" width="16" alt=""></div></div></section>
+<section><div class="mark"><img src="logo-c-lensa.svg" alt="Logo C"></div><div class="info"><img src="logo-c-lensa-teks.svg" alt="LUMORA"><div><h2>C. Lensa</h2><p>Siluet depan kacamata H2, tersusun dari bidang segitiga seperti plexus.</p></div><div class="uji"><span class="gelap"><img src="logo-c-lensa-teks-putih.svg" alt=""></span><img src="logo-c-lensa.svg" width="48" alt=""><img src="logo-c-lensa.svg" width="24" alt=""><img src="logo-c-lensa.svg" width="16" alt=""></div></div></section>
+</main><script src="kacamata.js"></script><script src="plexus.js"></script></body></html>

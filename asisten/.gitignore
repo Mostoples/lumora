@@ -1,0 +1,4 @@
+.env.local
+perangkat/lumora_suara/rahasia.h
+uji/keluaran.wav
+__pycache__/
